@@ -1,0 +1,13 @@
+# 环境文件 (绝对不能提交)
+.env
+__pycache__/
+*.pyc
+
+# 前端依赖
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# 系统文件
+.DS_Store
+Thumbs.db
